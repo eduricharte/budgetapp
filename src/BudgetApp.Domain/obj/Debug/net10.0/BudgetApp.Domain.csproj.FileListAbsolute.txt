@@ -9,3 +9,4 @@
 /home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/obj/Debug/net10.0/refint/BudgetApp.Domain.dll
 /home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/obj/Debug/net10.0/BudgetApp.Domain.pdb
 /home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/obj/Debug/net10.0/ref/BudgetApp.Domain.dll
+/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/obj/Debug/net10.0/BudgetApp.Domain.sourcelink.json

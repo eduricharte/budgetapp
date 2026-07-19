@@ -15,3 +15,4 @@
 /home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Infrastructure/obj/Debug/net10.0/refint/BudgetApp.Infrastructure.dll
 /home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Infrastructure/obj/Debug/net10.0/BudgetApp.Infrastructure.pdb
 /home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Infrastructure/obj/Debug/net10.0/ref/BudgetApp.Infrastructure.dll
+/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Infrastructure/obj/Debug/net10.0/BudgetApp.Infrastructure.sourcelink.json
