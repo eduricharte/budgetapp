@@ -1,0 +1,11 @@
+/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/bin/Debug/net10.0/BudgetApp.Domain.deps.json
+/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/bin/Debug/net10.0/BudgetApp.Domain.dll
+/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/bin/Debug/net10.0/BudgetApp.Domain.pdb
+/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/obj/Debug/net10.0/BudgetApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/obj/Debug/net10.0/BudgetApp.Domain.AssemblyInfoInputs.cache
+/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/obj/Debug/net10.0/BudgetApp.Domain.AssemblyInfo.cs
+/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/obj/Debug/net10.0/BudgetApp.Domain.csproj.CoreCompileInputs.cache
+/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/obj/Debug/net10.0/BudgetApp.Domain.dll
+/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/obj/Debug/net10.0/refint/BudgetApp.Domain.dll
+/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/obj/Debug/net10.0/BudgetApp.Domain.pdb
+/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/obj/Debug/net10.0/ref/BudgetApp.Domain.dll
