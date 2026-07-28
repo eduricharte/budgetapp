@@ -1,25 +1,36 @@
 {
   "format": 1,
   "restore": {
-    "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Api/BudgetApp.Api.csproj": {}
+    "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Api\\BudgetApp.Api.csproj": {}
   },
   "projects": {
-    "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Api/BudgetApp.Api.csproj": {
+    "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Api\\BudgetApp.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Api/BudgetApp.Api.csproj",
+        "projectUniqueName": "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Api\\BudgetApp.Api.csproj",
         "projectName": "BudgetApp.Api",
-        "projectPath": "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Api/BudgetApp.Api.csproj",
-        "packagesPath": "/home/edu/.nuget/packages/",
-        "outputPath": "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Api/obj/",
+        "projectPath": "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Api\\BudgetApp.Api.csproj",
+        "packagesPath": "C:\\Users\\jair.richarte\\.nuget\\packages\\",
+        "outputPath": "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Api\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+        ],
         "configFilePaths": [
-          "/home/edu/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\jair.richarte\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\DevExpress 19.2\\Components\\System\\Components\\Packages": {},
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files (x86)\\Text Control GmbH\\NuGetPackages": {},
+          "C:\\Program Files\\DevExpress 22.2\\Components\\System\\Components\\Packages": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -27,11 +38,11 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Application/BudgetApp.Application.csproj": {
-                "projectPath": "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Application/BudgetApp.Application.csproj"
+              "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Application\\BudgetApp.Application.csproj": {
+                "projectPath": "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Application\\BudgetApp.Application.csproj"
               },
-              "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Infrastructure/BudgetApp.Infrastructure.csproj": {
-                "projectPath": "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Infrastructure/BudgetApp.Infrastructure.csproj"
+              "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Infrastructure\\BudgetApp.Infrastructure.csproj": {
+                "projectPath": "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Infrastructure\\BudgetApp.Infrastructure.csproj"
               }
             }
           }
@@ -90,7 +101,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/edu/.dotnet/sdk/10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Users\\jair.richarte\\AppData\\Local\\Microsoft\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
@@ -508,22 +519,33 @@
         }
       }
     },
-    "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Application/BudgetApp.Application.csproj": {
+    "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Application\\BudgetApp.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Application/BudgetApp.Application.csproj",
+        "projectUniqueName": "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Application\\BudgetApp.Application.csproj",
         "projectName": "BudgetApp.Application",
-        "projectPath": "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Application/BudgetApp.Application.csproj",
-        "packagesPath": "/home/edu/.nuget/packages/",
-        "outputPath": "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Application/obj/",
+        "projectPath": "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Application\\BudgetApp.Application.csproj",
+        "packagesPath": "C:\\Users\\jair.richarte\\.nuget\\packages\\",
+        "outputPath": "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Application\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+        ],
         "configFilePaths": [
-          "/home/edu/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\jair.richarte\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\DevExpress 19.2\\Components\\System\\Components\\Packages": {},
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files (x86)\\Text Control GmbH\\NuGetPackages": {},
+          "C:\\Program Files\\DevExpress 22.2\\Components\\System\\Components\\Packages": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -531,8 +553,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/BudgetApp.Domain.csproj": {
-                "projectPath": "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/BudgetApp.Domain.csproj"
+              "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Domain\\BudgetApp.Domain.csproj": {
+                "projectPath": "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Domain\\BudgetApp.Domain.csproj"
               }
             }
           }
@@ -569,7 +591,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/edu/.dotnet/sdk/10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Users\\jair.richarte\\AppData\\Local\\Microsoft\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -847,22 +869,33 @@
         }
       }
     },
-    "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/BudgetApp.Domain.csproj": {
+    "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Domain\\BudgetApp.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/BudgetApp.Domain.csproj",
+        "projectUniqueName": "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Domain\\BudgetApp.Domain.csproj",
         "projectName": "BudgetApp.Domain",
-        "projectPath": "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/BudgetApp.Domain.csproj",
-        "packagesPath": "/home/edu/.nuget/packages/",
-        "outputPath": "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/obj/",
+        "projectPath": "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Domain\\BudgetApp.Domain.csproj",
+        "packagesPath": "C:\\Users\\jair.richarte\\.nuget\\packages\\",
+        "outputPath": "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Domain\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+        ],
         "configFilePaths": [
-          "/home/edu/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\jair.richarte\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\DevExpress 19.2\\Components\\System\\Components\\Packages": {},
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files (x86)\\Text Control GmbH\\NuGetPackages": {},
+          "C:\\Program Files\\DevExpress 22.2\\Components\\System\\Components\\Packages": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -904,7 +937,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/edu/.dotnet/sdk/10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Users\\jair.richarte\\AppData\\Local\\Microsoft\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -1182,22 +1215,33 @@
         }
       }
     },
-    "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Infrastructure/BudgetApp.Infrastructure.csproj": {
+    "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Infrastructure\\BudgetApp.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Infrastructure/BudgetApp.Infrastructure.csproj",
+        "projectUniqueName": "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Infrastructure\\BudgetApp.Infrastructure.csproj",
         "projectName": "BudgetApp.Infrastructure",
-        "projectPath": "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Infrastructure/BudgetApp.Infrastructure.csproj",
-        "packagesPath": "/home/edu/.nuget/packages/",
-        "outputPath": "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Infrastructure/obj/",
+        "projectPath": "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Infrastructure\\BudgetApp.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\jair.richarte\\.nuget\\packages\\",
+        "outputPath": "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+        ],
         "configFilePaths": [
-          "/home/edu/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\jair.richarte\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\DevExpress 19.2\\Components\\System\\Components\\Packages": {},
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files (x86)\\Text Control GmbH\\NuGetPackages": {},
+          "C:\\Program Files\\DevExpress 22.2\\Components\\System\\Components\\Packages": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -1205,8 +1249,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Application/BudgetApp.Application.csproj": {
-                "projectPath": "/home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Application/BudgetApp.Application.csproj"
+              "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Application\\BudgetApp.Application.csproj": {
+                "projectPath": "E:\\Edu\\Github\\budgetapp\\src\\BudgetApp.Application\\BudgetApp.Application.csproj"
               }
             }
           }
@@ -1253,7 +1297,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/edu/.dotnet/sdk/10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Users\\jair.richarte\\AppData\\Local\\Microsoft\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

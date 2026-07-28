@@ -10,3 +10,15 @@
 /home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/obj/Debug/net10.0/BudgetApp.Domain.pdb
 /home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/obj/Debug/net10.0/ref/BudgetApp.Domain.dll
 /home/edu/Documentos/Proyectos/BudgetApp/src/BudgetApp.Domain/obj/Debug/net10.0/BudgetApp.Domain.sourcelink.json
+E:\Edu\Github\budgetapp\src\BudgetApp.Domain\bin\Debug\net10.0\BudgetApp.Domain.deps.json
+E:\Edu\Github\budgetapp\src\BudgetApp.Domain\bin\Debug\net10.0\BudgetApp.Domain.dll
+E:\Edu\Github\budgetapp\src\BudgetApp.Domain\bin\Debug\net10.0\BudgetApp.Domain.pdb
+E:\Edu\Github\budgetapp\src\BudgetApp.Domain\obj\Debug\net10.0\BudgetApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Edu\Github\budgetapp\src\BudgetApp.Domain\obj\Debug\net10.0\BudgetApp.Domain.AssemblyInfoInputs.cache
+E:\Edu\Github\budgetapp\src\BudgetApp.Domain\obj\Debug\net10.0\BudgetApp.Domain.AssemblyInfo.cs
+E:\Edu\Github\budgetapp\src\BudgetApp.Domain\obj\Debug\net10.0\BudgetApp.Domain.csproj.CoreCompileInputs.cache
+E:\Edu\Github\budgetapp\src\BudgetApp.Domain\obj\Debug\net10.0\BudgetApp.Domain.sourcelink.json
+E:\Edu\Github\budgetapp\src\BudgetApp.Domain\obj\Debug\net10.0\BudgetApp.Domain.dll
+E:\Edu\Github\budgetapp\src\BudgetApp.Domain\obj\Debug\net10.0\refint\BudgetApp.Domain.dll
+E:\Edu\Github\budgetapp\src\BudgetApp.Domain\obj\Debug\net10.0\BudgetApp.Domain.pdb
+E:\Edu\Github\budgetapp\src\BudgetApp.Domain\obj\Debug\net10.0\ref\BudgetApp.Domain.dll

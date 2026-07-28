@@ -1,4 +1,4 @@
-using BudgetApp.Application.DTOs;
+﻿using BudgetApp.Application.DTOs;
 using BudgetApp.Application.Exceptions;
 using BudgetApp.Application.Interfaces;
 using Microsoft.AspNetCore.Authorization;
@@ -50,5 +50,11 @@ public class AllocationsController : ControllerBase
     {
         var balance = await _allocationService.GetBalanceAsync(id, ct);
         return balance is null ? NotFound() : Ok(balance);
+    }
+
+    [HttpGet("balance")]
+    public async Task<ActionResult<BalanceDto>> GetGlobalBalance(CancellationToken ct)
+    {
+        return Ok(await _allocationService.GetGlobalBalanceAsync(ct));
     }
 }

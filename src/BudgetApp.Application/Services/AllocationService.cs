@@ -1,4 +1,4 @@
-using BudgetApp.Application.Common;
+﻿using BudgetApp.Application.Common;
 using BudgetApp.Application.DTOs;
 using BudgetApp.Application.Exceptions;
 using BudgetApp.Application.Interfaces;
@@ -110,6 +110,29 @@ public class AllocationService : IAllocationService
         {
             DisponibleReal = (allocation.Income?.Monto ?? 0) - disponibleReal,
             ComprometidoPendiente = comprometido
+        };
+    }
+
+    public async Task<BalanceDto> GetGlobalBalanceAsync(CancellationToken ct)
+    {
+        var allocations = await _allocationRepo.GetHistoryAsync(ct);
+
+        var totalIngresos = allocations.Sum(a => a.Income?.Monto ?? 0);
+
+        var totalPagado = allocations
+            .SelectMany(a => a.Payments)
+            .Where(p => p.Status == PaymentStatus.Pagado)
+            .Sum(p => p.MontoPagado ?? 0);
+
+        var totalComprometido = allocations
+            .SelectMany(a => a.Payments)
+            .Where(p => p.Status == PaymentStatus.Pendiente)
+            .Sum(p => p.MontoPlaneado);
+
+        return new BalanceDto
+        {
+            DisponibleReal = totalIngresos - totalPagado,
+            ComprometidoPendiente = totalComprometido
         };
     }
 
