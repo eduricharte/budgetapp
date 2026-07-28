@@ -1,53 +1,58 @@
-# BudgetApp — Fase 1 (Backend base)
+# BudgetApp
+
+App personal de presupuesto: reparte tus ingresos entre deudas y categorías según prioridad.
 
 ## Qué incluye
-- Solución .NET con Clean Architecture: Domain, Application, Infrastructure, Api
-- Entidades, enums, motor de cálculo por prioridades (con pruebas unitarias)
-- EF Core + PostgreSQL configurado
-- Autenticación JWT + login con contraseña (BCrypt)
-- Controllers: Auth, Debts (CRUD completo), Allocations, Payments
+- **Backend**: .NET con Clean Architecture (Domain, Application, Infrastructure, Api), EF Core + PostgreSQL, JWT + login con contraseña (BCrypt), motor de cálculo por prioridades con pruebas unitarias.
+  Controllers: Auth, Categories, Debts, Income, Allocations, Payments.
+- **Frontend**: Angular (standalone components) — login, dashboard, ingreso, deudas, categorías.
+- **Deploy**: backend con Docker en Render, frontend en Cloudflare Pages.
 
-## Cómo correrlo
+## Correr el backend localmente
 
-1. **Requisitos**: .NET 10 SDK, Docker Desktop, extensión C# Dev Kit en VS Code.
+1. **Requisitos**: .NET 10 SDK, Docker Desktop.
 
-2. **Levanta PostgreSQL con Docker** (no hace falta instalarlo aparte):
+2. **Levanta PostgreSQL con Docker**:
    ```bash
-   docker run --name budgetapp-db -e POSTGRES_PASSWORD=3du126354.$! -e POSTGRES_DB=budgetapp -p 5432:5432 -d postgres:16
-   ```
-   Luego actualiza la cadena de conexión en `src/BudgetApp.Api/appsettings.json` con esa contraseña.
-
-3. **Genera el hash de tu contraseña** (para login). Crea un archivo `.cs` temporal o usa la consola de .NET:
-   ```csharp
-   Console.WriteLine(BCrypt.Net.BCrypt.HashPassword("tu-contraseña"));
-   ```
-   Copia el resultado a la variable de entorno `APP_PASSWORD_HASH`.
-
-4. **Variables de entorno** (copia `.env.example` como referencia):
-   ```
-   JWT_SECRET=una-clave-larga-aleatoria
-   APP_PASSWORD_HASH=el-hash-generado-en-el-paso-anterior
+   docker run --name budgetapp-db -e POSTGRES_PASSWORD=tu-password -e POSTGRES_DB=budgetapp -p 5432:5432 -d postgres:16
    ```
 
-5. **Restaurar paquetes y crear la migración inicial**:
+3. **Variables de entorno** — copia [`src/BudgetApp.Api/.env.example`](src/BudgetApp.Api/.env.example) como referencia y configúralas como variables de entorno reales (o en `appsettings.Development.json`, que no se trackea):
+   - `ConnectionStrings__DefaultConnection` — con el password que usaste en el paso 2
+   - `JWT_SECRET` — clave larga y aleatoria
+   - `APP_PASSWORD_HASH` — genera el hash de tu contraseña:
+     ```csharp
+     Console.WriteLine(BCrypt.Net.BCrypt.HashPassword("tu-contraseña"));
+     ```
+   - `ALLOWED_ORIGINS` — opcional, orígenes extra permitidos por CORS (localhost:4200 ya está permitido siempre)
+
+4. **Restaurar paquetes y crear la base de datos**:
    ```bash
-   cd BudgetApp
    dotnet restore
    dotnet tool install --global dotnet-ef   # si no lo tienes
-   dotnet ef migrations add InitialCreate --project src/BudgetApp.Infrastructure --startup-project src/BudgetApp.Api
    dotnet ef database update --project src/BudgetApp.Infrastructure --startup-project src/BudgetApp.Api
    ```
 
-6. **Correr la API**:
+5. **Correr la API**:
    ```bash
    dotnet run --project src/BudgetApp.Api
    ```
-   Swagger disponible en `https://localhost:xxxx/swagger`
+   Swagger disponible en `https://localhost:xxxx/swagger`.
 
-7. **Correr las pruebas**:
+6. **Correr las pruebas**:
    ```bash
    dotnet test
    ```
 
-## Siguiente paso
-Fase 2 del plan: ya con esto corriendo, probar los endpoints en Swagger/Postman antes de empezar el frontend Angular.
+## Correr el frontend localmente
+
+```bash
+cd frontend
+npm install
+npm start
+```
+Sirve en `http://localhost:4200`. Apunta a `http://localhost:5000/api` en desarrollo ([environment.development.ts](frontend/src/environments/environment.development.ts)).
+
+## Deploy
+- **Backend**: `src/BudgetApp.Api/Dockerfile` (multi-stage, build + runtime). Desplegado en Render, leyendo variables de entorno para conexión, JWT y CORS.
+- **Frontend**: Cloudflare Pages, build automático desde `main` (`frontend/.nvmrc` fija la versión de Node).
