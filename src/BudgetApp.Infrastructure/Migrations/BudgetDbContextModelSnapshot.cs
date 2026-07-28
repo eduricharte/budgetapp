@@ -28,11 +28,17 @@ namespace BudgetApp.Infrastructure.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uuid");
 
+                    b.Property<DateTime>("CreatedAtUtc")
+                        .HasColumnType("timestamp with time zone");
+
                     b.Property<DateOnly>("Fecha")
                         .HasColumnType("date");
 
                     b.Property<Guid>("IncomeId")
                         .HasColumnType("uuid");
+
+                    b.Property<decimal>("Sobrante")
+                        .HasColumnType("numeric");
 
                     b.HasKey("Id");
 

@@ -17,6 +17,11 @@ public class AllocationRepository : IAllocationRepository
             .Include(a => a.Payments)
             .FirstOrDefaultAsync(a => a.Id == id, ct);
 
+    public async Task<Allocation?> GetLastAsync(CancellationToken ct)
+        => await _context.Allocations
+            .OrderByDescending(a => a.CreatedAtUtc)
+            .FirstOrDefaultAsync(ct);
+
     public async Task<IEnumerable<Allocation>> GetHistoryAsync(CancellationToken ct)
         => await _context.Allocations
             .Include(a => a.Income)
