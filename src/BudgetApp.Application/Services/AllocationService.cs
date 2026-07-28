@@ -45,12 +45,16 @@ public class AllocationService : IAllocationService
             .Concat(deudas.Select(d => new PriorityItem(d.Id, d.Prioridad, d.PagoMensual, EsDeuda: true)))
             .ToList();
 
-        var resultado = _engine.Calculate(income.Monto, items);
+        var ultimaAllocation = await _allocationRepo.GetLastAsync(ct);
+        var ingresoEfectivo = income.Monto + (ultimaAllocation?.Sobrante ?? 0);
+
+        var resultado = _engine.Calculate(ingresoEfectivo, items);
 
         var allocation = new Allocation
         {
             IncomeId = income.Id,
-            Fecha = DateOnly.FromDateTime(DateTime.UtcNow)
+            Fecha = DateOnly.FromDateTime(DateTime.UtcNow),
+            Sobrante = resultado.Sobrante
         };
 
         foreach (var plan in resultado.Planes)
@@ -142,7 +146,7 @@ public class AllocationService : IAllocationService
         {
             AllocationId = allocation.Id,
             Fecha = allocation.Fecha,
-            Sobrante = 0,
+            Sobrante = allocation.Sobrante,
             Planes = allocation.Payments.Select(p => new PaymentPlanDto
             {
                 PaymentId = p.Id,
